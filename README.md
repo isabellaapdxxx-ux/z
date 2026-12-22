@@ -30,3 +30,9 @@ python src/storyboard.py
 
 Voice models are not stored in this repository. They come from the `thewh1teagle/kokoro-onnx` GitHub release
 `model-files-v1.0` (`kokoro-v1.0.onnx`, `voices-v1.0.bin`).
+
+---
+
+# How IQ works (60-second explainer)
+
+A separate project in this repository. The video is `output/iq-video.mp4`, its fact sources are in `sources.md`, and the code is in [`iq-video/`](iq-video/README.md).

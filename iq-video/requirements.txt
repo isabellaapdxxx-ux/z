@@ -1,0 +1,5 @@
+kokoro-onnx==0.6.1
+numpy
+scipy
+soundfile
+faster-whisper  # only for audio/check_vo.py
